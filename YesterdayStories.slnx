@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="yesterdaystories.client/yesterdaystories.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="YesterdayStories.Server/YesterdayStories.Server.csproj" />
+</Solution>

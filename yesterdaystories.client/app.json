@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "yesterdaystories",
+    "slug": "yesterdaystories",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+
+    "android": {
+      "package": "com.yesterdaystories.app"
+    },
+
+    "ios": {
+      "bundleIdentifier": "com.yesterdaystories.app"
+    }
+  }
+}
